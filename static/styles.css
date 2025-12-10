@@ -1,0 +1,64 @@
+body {
+  background: #0a0a0f;
+  color: #e0e0e0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #14141f;
+  border-bottom: 1px solid #222;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 220px);
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.card {
+  background: #1a1a26;
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  border: 1px solid #333;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.product {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.cover {
+  width: 350px;
+  border-radius: 10px;
+}
+
+.info {
+  max-width: 600px;
+}
+
+button {
+  background: #ff5a00;
+  padding: 12px 20px;
+  border: none;
+  color: white;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: .9;
+}

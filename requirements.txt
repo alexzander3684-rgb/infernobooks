@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+jinja2
+stripe
+openai
+Pillow
+img2pdf
+python-multipart

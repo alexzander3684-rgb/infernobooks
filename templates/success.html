@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank you – {{ store_name }}</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header>
+  <h1>Thank you for your purchase!</h1>
+</header>
+<main>
+  {% if product %}
+    <p>You purchased: <strong>{{ product.title }}</strong></p>
+    <p>Your download will be available via Stripe's receipt email. (You can also add direct download logic later.)</p>
+  {% else %}
+    <p>Payment successful.</p>
+  {% endif %}
+  <p><a href="/">Back to store</a></p>
+</main>
+</body>
+</html>

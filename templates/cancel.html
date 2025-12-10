@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment canceled – {{ store_name }}</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header>
+  <h1>Payment canceled</h1>
+</header>
+<main>
+  {% if product %}
+    <p>Your order for <strong>{{ product.title }}</strong> was canceled.</p>
+  {% endif %}
+  <p><a href="/">Back to store</a></p>
+</main>
+</body>
+</html>

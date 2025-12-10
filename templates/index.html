@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ store_name }} – Premium Adult Coloring Books</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header>
+  <h1>{{ store_name }}</h1>
+  <p>AI-crafted adult coloring books – dark, detailed, and designed for relaxation.</p>
+  <p class="mode">Stripe mode: {{ mode }}</p>
+</header>
+
+<main>
+  {% if products %}
+    <div class="grid">
+      {% for p in products %}
+        <a class="card" href="/product/{{ p.id }}">
+          <img src="{{ p.cover_image }}" alt="{{ p.title }}">
+          <h2>{{ p.title }}</h2>
+          <p>${{ '%.2f' % (p.price_cents / 100) }}</p>
+        </a>
+      {% endfor %}
+    </div>
+  {% else %}
+    <p>No products yet. Run <code>python3 build_and_publish.py</code> to generate books.</p>
+  {% endif %}
+</main>
+
+<footer>
+  <p>© {{ store_name }} – InfernoBooks AI Publishing</p>
+</footer>
+</body>
+</html>
